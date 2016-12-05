@@ -45,7 +45,7 @@ tns:car
 
 #Väljund:
 
- <ns2:getSalesPersonResponse xmlns:ns2="http://kristjan.io/webService">
+     <ns2:getSalesPersonResponse xmlns:ns2="http://kristjan.io/webService">
          <ns2:salesperson>
             <ns2:id>0</ns2:id>
             <ns2:name>Juhan Maasikas</ns2:name>
