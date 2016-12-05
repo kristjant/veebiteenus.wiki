@@ -11,10 +11,6 @@ Teenus autode pärimiseks
 
 
 #Sisendpäring:
-
-<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:web="http://kristjan.io/webService">
-   <soapenv:Header/>
-   <soapenv:Body>
       <web:getCarRequest>
          <web:apiToken>333</web:apiToken>
          <web:requestId>qweqwe</web:requestId>
@@ -28,8 +24,6 @@ Teenus autode pärimiseks
          <web:salesPersonId>0</web:salesPersonId>
 
       </web:getCarRequest>
-   </soapenv:Body>
-</soapenv:Envelope>
 
 #Väljundandmed:
 * id- xs:int
