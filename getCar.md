@@ -22,7 +22,6 @@ Teenus autode pärimiseks
          <web:model>?</web:model>
          <!--Optional:-->
          <web:salesPersonId>0</web:salesPersonId>
-
       </web:getCarRequest>
 
 #Väljundandmed:
