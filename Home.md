@@ -1,6 +1,6 @@
- WSDL documentation:
- addCar
- getCar
- addSalesPerson
- getSalesPerson
+ WSDL documentation:  
+*addCar
+*getCar
+*addSalesPerson
+*getSalesPerson
   
