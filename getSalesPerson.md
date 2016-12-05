@@ -32,7 +32,7 @@ tns:salesPerson:
 * email- xs:string
 * car - tns:car - list
 
-tns\:car:
+tns:car
 * id- xs:int
 * salesPersonId- xs:int
 * make- xs:string
